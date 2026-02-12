@@ -164,8 +164,7 @@ $$
 ## CO₂ Emissions Constraints
 
 $$
-\sum_{r,t,g \in DG} \left(e_{g} \cdot P_{r,g,t} \right) 
-- \sum_{r,t} \left(\pi_{BECCS} \cdot P_{r,BECCS,t} + \pi_{DAC} \cdot D_{r,t}^{DAC} \right)
+\sum_{r,t,g \in DG} \left(e_{g} \cdot P_{r,g,t} \right) - \sum_{r,t} \left(\pi_{BECCS} \cdot P_{r,BECCS,t} + \pi_{DAC} \cdot D_{r,t}^{DAC} \right)
 \leq cb
 $$
 
